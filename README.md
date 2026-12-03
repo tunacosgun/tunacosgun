@@ -1,14 +1,13 @@
 <div align="center">
 
-# Tunahan Coşgun
+<img src="assets/banner.svg" alt="Tunahan Coşgun · Full-stack engineer" width="100%">
 
-**Full-stack engineer and founder of TunaSoft Yazılım**
+<br><br>
 
-Backend systems, iOS and cross-platform apps, and the infrastructure that keeps them running.
-
-[![Website](https://img.shields.io/badge/tunahancosgun.dev-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://tunahancosgun.dev)
-[![Email](https://img.shields.io/badge/info@tunahancosgun.dev-111111?style=flat-square&logo=maildotru&logoColor=white)](mailto:info@tunahancosgun.dev)
-[![Book a call](https://img.shields.io/badge/Book_a_call-111111?style=flat-square&logo=googlecalendar&logoColor=white)](https://cal.com/tunacosgun/intro)
+[![Website](https://img.shields.io/badge/tunahancosgun.dev-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://tunahancosgun.dev)
+[![Email](https://img.shields.io/badge/info@tunahancosgun.dev-0D1117?style=for-the-badge&logo=maildotru&logoColor=58A6FF)](mailto:info@tunahancosgun.dev)
+[![Book a call](https://img.shields.io/badge/Book_a_call-0D1117?style=for-the-badge&logo=googlecalendar&logoColor=58A6FF)](https://cal.com/tunacosgun/intro)
+[![Profile views](https://komarev.com/ghpvc/?username=tunacosgun&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS)](https://github.com/tunacosgun)
 
 </div>
 
@@ -20,42 +19,54 @@ I run **TunaSoft Yazılım** together with **Duygu Durmuş**. We build and opera
 
 Most projects reach me as an idea or a half-finished system. I take them through architecture, backend, web and mobile clients, payments and deployment, and stay on for operations once real users arrive. I care about clear domain models, predictable releases and code that the next developer can pick up without a guide.
 
-**What I work on day to day**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Backend services in **Go** and **TypeScript (NestJS, Node.js)** with PostgreSQL and Redis
-- Native **iOS** with Swift and SwiftUI, cross-platform apps with **Flutter** and **React Native**
-- Web products and admin panels with **Next.js** and **React**
-- Payments and wallets: Stripe, iyzico, PayTR, webhook handling, refunds and reconciliation
-- Networking: WireGuard, VLESS / Xray, iOS Network Extension
-- Real-time systems: WebSockets, SignalR, live auctions and multiplayer servers
-- Self-hosted infrastructure: Docker, blue/green deploys, Nginx, monitoring
+**Backend & infrastructure**
+- Go and TypeScript (NestJS, Node.js) services
+- PostgreSQL, Redis, Prisma
+- Docker, blue/green deploys, Nginx, monitoring
+- WireGuard, VLESS / Xray, Network Extension
+
+</td>
+<td width="50%" valign="top">
+
+**Product & clients**
+- Native iOS with Swift and SwiftUI
+- Flutter and React Native apps
+- Next.js and React web apps and admin panels
+- Payments: Stripe, iyzico, PayTR, wallets, refunds
+
+</td>
+</tr>
+</table>
 
 <br>
 
 ## Recent client work
 
-Most commercial work lives in private repositories. A few recent examples:
+Most commercial work lives in private repositories.
 
-| Product | What we built |
-|---|---|
-| **eSIM sales platform** | Multi-brand eSIM storefront, dealer panel, partner REST API, wallet and bank-transfer top-ups, travel assistant chat, iOS app. Runs in 13 languages. |
-| **Land sales and live auctions** | Listing platform with real-time bidding, deposits, CRM and an admin panel for the sales team. |
-| **Agricultural machinery quoting** | Quotation and dealer workflow for a tractor distributor, with a web panel and mobile app for field sales. |
-| **Forex and trading tools** | Market dashboards and technical analysis front ends. |
-| **Service and booking apps** | Appointment, payment and management apps for small businesses. |
+<p align="center">
+  <img src="assets/cards/esim.svg" width="49%" alt="eSIM sales platform">
+  <img src="assets/cards/auction.svg" width="49%" alt="Land sales and live auctions">
+  <img src="assets/cards/tractor.svg" width="49%" alt="Machinery quoting system">
+  <img src="assets/cards/fintech.svg" width="49%" alt="Trading and booking tools">
+</p>
 
 <br>
 
 ## Selected public projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [**net-tapu-platform**](https://github.com/tunacosgun/net-tapu-platform) | Real estate and land sales platform with live online auctions | TypeScript · Node.js · PostgreSQL · WebSockets |
-| [**eCommerce**](https://github.com/tunacosgun/eCommerce) | iOS shopping app with catalogue, cart and Stripe checkout | Swift · SwiftUI · Firebase · Stripe |
-| [**vpn-apple-kit**](https://github.com/tunacosgun/vpn-apple-kit) | WireGuard VPN client for iOS, iPadOS and macOS | Swift · Network Extension |
-| [**proxy-platform**](https://github.com/tunacosgun/proxy-platform) | Proxy server supporting WireGuard, VLESS, Xray, Shadowsocks and Hysteria | Go |
-| [**okey-server**](https://github.com/tunacosgun/okey-server) | Real-time multiplayer server for the tile game Okey | C# · ASP.NET Core · SignalR |
-| [**freexa**](https://github.com/tunacosgun/freexa) | Freelance marketplace with listings, offers and messaging | JavaScript |
+<p align="center">
+  <a href="https://github.com/tunacosgun/net-tapu-platform"><img src="assets/cards/net-tapu-platform.svg" width="49%" alt="net-tapu-platform"></a>
+  <a href="https://github.com/tunacosgun/eCommerce"><img src="assets/cards/eCommerce.svg" width="49%" alt="eCommerce"></a>
+  <a href="https://github.com/tunacosgun/vpn-apple-kit"><img src="assets/cards/vpn-apple-kit.svg" width="49%" alt="vpn-apple-kit"></a>
+  <a href="https://github.com/tunacosgun/proxy-platform"><img src="assets/cards/proxy-platform.svg" width="49%" alt="proxy-platform"></a>
+  <a href="https://github.com/tunacosgun/okey-server"><img src="assets/cards/okey-server.svg" width="49%" alt="okey-server"></a>
+  <a href="https://github.com/tunacosgun/freexa"><img src="assets/cards/freexa.svg" width="49%" alt="freexa"></a>
+</p>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -97,30 +108,39 @@ Most commercial work lives in private repositories. A few recent examples:
 
 ## Stack
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,ts,swift,dart,cs,php,py&theme=dark" alt="Languages"><br>
+  <img src="https://skillicons.dev/icons?i=nestjs,nextjs,react,flutter,laravel,dotnet,nodejs&theme=dark" alt="Frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,prisma,docker,nginx,githubactions,linux&theme=dark" alt="Infrastructure">
+</p>
+
 <br>
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?style=flat-square&logo=swift&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg">
+    <img src="profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Contribution summary">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg">
+    <img src="profile-summary-card-output/github/2-most-commit-language.svg" width="49%" alt="Most used languages">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/4-productive-time.svg">
+    <img src="profile-summary-card-output/github/4-productive-time.svg" width="49%" alt="Commit times">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tunacosgun/tunacosgun/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/tunacosgun/tunacosgun/output/snake.svg" width="100%" alt="Contribution graph">
+  </picture>
+</p>
 
 <br>
 

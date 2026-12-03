@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="419" height="189" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="5" height="189" rx="2" fill="#39C5CF"/>
+  <text x="24" y="38" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#39C5CF" letter-spacing="1.5">OPEN SOURCE · INFRASTRUCTURE</text>
+  <text x="24" y="66" font-size="21" font-weight="700" fill="#F0F6FC">proxy-platform</text>
+  <text x="394" y="66" text-anchor="end" font-size="26">⚡</text>
+  <text x="24" y="94" font-size="14" fill="#9DA7B3">Proxy server supporting WireGuard, VLESS, Xray,</text>
+  <text x="24" y="113" font-size="14" fill="#9DA7B3">Shadowsocks and Hysteria in one binary.</text>
+  <rect x="24" y="144" width="36" height="24" rx="12" fill="#39C5CF" fill-opacity="0.14"/>
+      <text x="42" y="160" text-anchor="middle" font-size="12" fill="#39C5CF">Go</text>
+<rect x="68" y="144" width="51" height="24" rx="12" fill="#39C5CF" fill-opacity="0.14"/>
+      <text x="93.5" y="160" text-anchor="middle" font-size="12" fill="#39C5CF">Xray</text>
+<rect x="127" y="144" width="87" height="24" rx="12" fill="#39C5CF" fill-opacity="0.14"/>
+      <text x="170.5" y="160" text-anchor="middle" font-size="12" fill="#39C5CF">WireGuard</text>
+</svg>

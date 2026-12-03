@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="419" height="189" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="5" height="189" rx="2" fill="#D29922"/>
+  <text x="24" y="38" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#D29922" letter-spacing="1.5">CLIENT · AGRICULTURE</text>
+  <text x="24" y="66" font-size="21" font-weight="700" fill="#F0F6FC">Machinery quoting system</text>
+  <text x="394" y="66" text-anchor="end" font-size="26">🚜</text>
+  <text x="24" y="94" font-size="14" fill="#9DA7B3">Quotation and dealer workflow for a tractor</text>
+  <text x="24" y="113" font-size="14" fill="#9DA7B3">distributor, with a web panel and a mobile app for</text>
+  <text x="24" y="132" font-size="14" fill="#9DA7B3">field sales.</text>
+  <rect x="24" y="144" width="72" height="24" rx="12" fill="#D29922" fill-opacity="0.14"/>
+      <text x="60" y="160" text-anchor="middle" font-size="12" fill="#D29922">Next.js</text>
+<rect x="104" y="144" width="51" height="24" rx="12" fill="#D29922" fill-opacity="0.14"/>
+      <text x="129.5" y="160" text-anchor="middle" font-size="12" fill="#D29922">Expo</text>
+<rect x="163" y="144" width="94" height="24" rx="12" fill="#D29922" fill-opacity="0.14"/>
+      <text x="210" y="160" text-anchor="middle" font-size="12" fill="#D29922">PostgreSQL</text>
+</svg>
