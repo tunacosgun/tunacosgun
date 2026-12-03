@@ -1,15 +1,8 @@
-<div align="center">
+# Tunahan Coşgun
 
-<img src="assets/banner.svg" alt="Tunahan Coşgun · Full-stack engineer" width="100%">
+Full-stack engineer, co-founder of **TunaSoft Yazılım**. Based in Turkey.
 
-<br><br>
-
-[![Website](https://img.shields.io/badge/tunahancosgun.dev-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://tunahancosgun.dev)
-[![Email](https://img.shields.io/badge/info@tunahancosgun.dev-0D1117?style=for-the-badge&logo=maildotru&logoColor=58A6FF)](mailto:info@tunahancosgun.dev)
-[![Book a call](https://img.shields.io/badge/Book_a_call-0D1117?style=for-the-badge&logo=googlecalendar&logoColor=58A6FF)](https://cal.com/tunacosgun/intro)
-[![Profile views](https://komarev.com/ghpvc/?username=tunacosgun&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS)](https://github.com/tunacosgun)
-
-</div>
+[tunahancosgun.dev](https://tunahancosgun.dev) &nbsp;·&nbsp; [info@tunahancosgun.dev](mailto:info@tunahancosgun.dev) &nbsp;·&nbsp; [Book a call](https://cal.com/tunacosgun/intro)
 
 <br>
 
